@@ -1,0 +1,9 @@
+CREATE TABLE Person(
+ID INT NOT NULL,
+Person_name VARCHAR(50) NOT NULL,
+Birth_date DATE ,
+Phone VARCHAR(15), 
+CONSTRAINT pk_person PRIMARY KEY(ID)
+)
+
+SELECT * FROM Person
