@@ -1,0 +1,19 @@
+--TRUNCATE THE DATE TO A SPECIFIC PART
+
+/*SELECT 
+CreationTime
+DATETRUNC(YEAR,CreationTime) OnlyYear,
+DATETRUNC(MONTH,CreationTime) OnlyMonth,
+DATETRUNC(DAY,CreationTime) OnlyDay,
+DATETRUNC(MINUTE,CreationTime) OnlyMinute,
+DATETRUNC(HOUR,CreationTime) OnlyHour*/
+
+
+--DETECT HOW MUCH TIME A PERTICULAR MONTH BELONGS
+
+SELECT 
+DATETRUNC(MONTH,CreationTime),
+COUNT(*)
+
+FROM Sales.Orders
+GROUP BY DATETRUNC(MONTH,CreationTime)

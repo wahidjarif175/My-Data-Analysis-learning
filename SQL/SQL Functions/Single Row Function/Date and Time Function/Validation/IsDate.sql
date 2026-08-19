@@ -1,0 +1,13 @@
+SELECT
+OrderDate,
+ISDATE(Orderdate),
+CASE WHEN ISDATE(OrderDate) = 1 THEN CAST(OrderDate AS DATE) 
+ELSE NULL END NewOrderDate
+
+FROM 
+(
+SELECT '2025-08-20' AS OrderDate UNION
+SELECT '2025-08-04' AS OrderDate UNION
+SELECT '2025-08-25' AS OrderDate UNION
+SELECT '2025-08' AS OrderDate 
+) AS SubqueryAlias

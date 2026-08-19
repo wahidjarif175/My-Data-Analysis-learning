@@ -1,0 +1,3 @@
+SELECT
+ROUND(3.512,2),
+ABS(-5)

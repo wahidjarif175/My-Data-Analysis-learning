@@ -1,0 +1,18 @@
+--COMBINE THE DATA FROM EMOLOYEES AND CUSTOMERS INTO ONE TABLE WITHOUT DUPLICATES
+
+SELECT 
+FirstName,
+LastName
+FROM Sales.Employees
+
+UNION
+
+SELECT 
+FirstName,
+LastName
+FROM Sales.Customers
+
+
+
+
+
